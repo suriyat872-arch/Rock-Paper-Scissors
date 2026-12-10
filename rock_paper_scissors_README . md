@@ -1,0 +1,51 @@
+# Rock Paper Scissors Game
+
+## Project Description
+This is a Python-based Rock Paper Scissors game where the player competes against the computer.
+
+The computer randomly chooses rock, paper, or scissors. The game follows the best-of-5 format.
+
+## Features
+- Player can choose rock, paper, or scissors.
+- Supports short inputs: r, p, and s.
+- Computer makes random moves.
+- Displays the winner of each round.
+- Keeps track of scores.
+- Best of 5 game format.
+- Offers a rematch option.
+- Handles invalid inputs.
+
+## How to Run
+
+1. Install Python on your computer.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Run this command:
+
+```bash
+python rock_paper_scissors.py
+```
+
+## Sample Game
+
+```text
+Welcome to Rock Paper Scissors!
+
+Best of 5 Game!
+First to 3 points wins.
+
+Choose rock, paper, or scissors (r/p/s): rock
+
+You chose: rock
+Computer chose: scissors
+You win this round!
+
+Score - You: 1 | Computer: 0
+```
+
+## Technologies Used
+- Python
+- Random module
+
+## Author
+Internship Project
